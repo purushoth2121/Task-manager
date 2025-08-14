@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuerry</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" alt="JQuerry"></script>
+    <style>
+        /* === Base Styling === */
+        body {
+            background: linear-gradient(135deg, #000000, #1e1e1e);
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* === Title === */
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        /* === Input & Button === */
+        #taskinput {
+            padding: 12px;
+            width: 250px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            margin-right: 10px;
+        }
+
+        #addtask {
+            padding: 12px 20px;
+            background: green;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        #addtask:hover {
+            background: darkgreen;
+        }
+
+        /* === Task List Box === */
+        #tasklist {
+            margin-top: 20px;
+            padding: 20px;
+            height: auto;
+            list-style: none;
+            border: 2px solid #ffffff33;
+            border-radius: 15px;
+            background-color: rgba(255, 255, 255, 0.05);
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* === Task Items === */
+        #tasklist li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+        #tasklist li:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        /* === Completed Task === */
+        .highlight {
+            text-decoration: line-through;
+            color: #aaa;
+        }
+
+        /* === Buttons inside Task Items === */
+        .edit {
+            color: blue;
+            margin-left: 10px;
+            padding: 5px 10px;
+            border: 2px solid blue;
+            border-radius: 6px;
+            cursor: pointer;
+            background: transparent;
+            transition: 0.3s;
+        }
+
+        .edit:hover {
+            background: blue;
+            color: white;
+        }
+
+        .removebtn {
+            color: red;
+            margin-left: 10px;
+            padding: 5px 10px;
+            border: 2px solid red;
+            border-radius: 6px;
+            cursor: pointer;
+            background: transparent;
+            transition: 0.3s;
+        }
+
+        .removebtn:hover {
+            background: red;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <h1>Task Manager</h1>
+    <input type="text" id="taskinput" placeholder="ener your task">
+    <button id="addtask">Add Task</button>
+    <ul id="tasklist">
+
+    </ul>
+
+    <script src="./script.js">
+    </script>
+</body>
+
+</html>
